@@ -88,11 +88,3 @@ curl -X POST "http://localhost:3000/evaluate-grade?score=85"
 # Scor 95 → A
 curl -X POST "http://localhost:3000/evaluate-grade?score=95"
 
-
-⸻
-
-Если хочешь, могу:
-	•	сделать более формальную версию (академическую)
-	•	сделать README уровня GitHub production
-	•	сократить до 1 страницы
-	•	переписать под CV / portfolio / thesis style
